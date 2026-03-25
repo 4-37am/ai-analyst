@@ -1,0 +1,20 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local secrets and private credentials
+*.key
+*.pem
+*.p12
+
+# Local Python tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# Local virtual environments
+.venv/
+venv/

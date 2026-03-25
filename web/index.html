@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analytics AI Assistant</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">AI Assistant Prototype</p>
+        <h1>Product Analytics AI assistant</h1>
+        <p class="subtitle">
+          An AI analyst that helps find answers about our database, our metrics, and the performance of those metrics.
+        </p>
+      </section>
+
+      <section class="chat-card">
+        <div id="chat" class="chat-log" aria-live="polite"></div>
+
+        <form id="chat-form" class="composer">
+          <label class="composer-label" for="question">New question</label>
+          <div class="composer-row">
+            <input
+              id="question"
+              name="question"
+              type="text"
+              placeholder="For example: which table contains payment method data?"
+              autocomplete="off"
+              required
+            />
+            <button id="send-button" type="submit">Ask</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <template id="message-template">
+      <article class="message">
+        <div class="message-role"></div>
+        <div class="message-body"></div>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
