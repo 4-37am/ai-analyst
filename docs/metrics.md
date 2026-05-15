@@ -147,7 +147,7 @@ Formula:
 
 ```sql
 count(distinct case
-    when julianday(last_activity_date) - julianday(registration_date) > X then user_id
+    when julianday(last_activity_date) - julianday(registration_date) = X then user_id
 end) * 1.0
 / nullif(count(distinct user_id), 0)
 ```
