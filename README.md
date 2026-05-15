@@ -63,6 +63,8 @@ export TELEGRAM_BOT_TOKEN=your_telegram_bot_token
 python3 src/telegram_bot.py
 ```
 
+More details in [overview](https://github.com/4-37am/ai-analyst/blob/main/docs/assistant_overview.md).
+
 ## Notes
 
 - The retriever splits `docs/*.md` into chunks by markdown sections.
